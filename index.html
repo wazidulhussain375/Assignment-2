@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>TechWave Podcast</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300..900&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: "Work Sans", sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-[#1A0B2E] text-white">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="bg-[#1A0B2E]">
+        <div class="max-w-[1600px] mx-auto flex items-center justify-between px-6 lg:px-32 py-6">
+
+            <img src="images/TechWave.png" class="w-36" alt="TechWave">
+
+            <ul class="hidden lg:flex gap-10 font-medium">
+                <li><a href="#about" class="hover:text-pink-400">About</a></li>
+                <li><a href="#episodes" class="hover:text-pink-400">Episodes</a></li>
+                <li><a href="#host" class="hover:text-pink-400">Host</a></li>
+            </ul>
+
+            <button
+                class="hidden lg:flex items-center gap-2 px-6 py-3 rounded-full font-semibold bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 hover:scale-105 transition">
+                Subscribe <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <i class="fa-solid fa-bars text-2xl lg:hidden"></i>
+        </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <section class="relative bg-[url('images/hero-bg.png')] bg-cover bg-center text-center py-32">
+
+        <div class="relative inline-block">
+            <img src="images/hero-circle.png" alt="Podcast Circle" class="mx-auto">
+
+            <img src="images/microphone.png" alt="Microphone"
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 sm:w-28 lg:w-32 drop-shadow-lg">
+
+            <span class="absolute top-4 right-6 bg-pink-500 text-xs px-3 py-1 rounded-full">
+                NEW
+            </span>
+        </div>
+
+    </section>
+
+    <h1 class="text-4xl lg:text-6xl font-black mt-10 text-center">TechWave</h1>
+    <p class="text-white/70 max-w-xl mx-auto mt-4 text-center">
+        Your daily dose of tech insights, productivity hacks, and personal growth
+    </p>
+
+    <div class="flex flex-wrap justify-center gap-4 mt-8">
+        <button
+            class="flex items-center gap-2 px-6 py-4 rounded-full font-semibold bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 hover:scale-105 transition">
+            <i class="fa-brands fa-spotify"></i> Listen on Spotify
+        </button>
+
+        <button
+            class="flex items-center gap-2 px-6 py-4 rounded-full border border-green-400 text-green-400 hover:bg-green-400 hover:text-black transition">
+            <i class="fa-regular fa-bell"></i> Subscribe
+        </button>
+    </div>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="py-24">
+
+        <div class="max-w-5xl mx-auto text-center px-6">
+            <h2 class="text-4xl font-bold mb-6">About The Podcast</h2>
+            <p class="text-white/70 mb-12">
+                TechWave is your go-to podcast for staying ahead in the fast-paced world of technology. We break down
+                complex topics into digestible insights, explore productivity strategies that actually work, and share
+                stories of personal growth from industry leaders.
+            </p>
+            <p class="text-white/70">
+                Join thousands of young professionals and tech enthusiasts who start their day with TechWave.
+            </p>
+        </div>
+
+        <div class="max-w-5xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-8 text-center px-6 mt-12">
+            <div>
+                <h3 class="text-green-400 text-4xl font-black">150K+</h3>
+                <p class="text-white/70">Monthly Listeners</p>
+            </div>
+            <div>
+                <h3 class="text-green-400 text-4xl font-black">200+</h3>
+                <p class="text-white/70">Episodes</p>
+            </div>
+            <div>
+                <h3 class="text-green-400 text-4xl font-black">4.9★</h3>
+                <p class="text-white/70">Rating</p>
+            </div>
+            <div>
+                <h3 class="text-green-400 text-4xl font-black">50+</h3>
+                <p class="text-white/70">Experts</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= WHY CHOOSE ================= -->
+    <section class="bg-[#0e0b1a] py-16">
+        <div class="max-w-6xl mx-auto px-4">
+
+            <h2 class="text-3xl lg:text-4xl font-bold text-white text-center mb-12">
+                Why Choose TechWave
+            </h2>
+
+            <div class="grid grid-cols-3 gap-6">
+
+                <!-- Card 1 -->
+
+
+                <div class="row-span-2 bg-[#1a1233] rounded-2xl p-6 shadow-lg
+            flex flex-col justify-center items-center">
+
+                    <div class="flex flex-col gap-3 mb-4 w-full">
+                        <div
+                            class="bg-gradient-to-r from-pink-500 to-purple-500 w-12 h-12 rounded-xl flex items-center justify-center">
+                            <i class="fa-solid fa-headphones text-white"></i>
+                        </div>
+
+                        <h3 class="text-white font-semibold text-lg">
+                            Premium Audio Quality
+                        </h3>
+                    </div>
+
+                    <p class="text-white/70 text-xs w-full">
+                        Experience crystal-clear sound with professional-grade recording equipment and expert audio
+                        engineering. Every episode is mastered for optimal listening across all devices and platforms.
+                    </p>
+
+                </div>
+
+
+
+                <!-- Card 2 -->
+                <div class="col-span-2 bg-[#1a1233] rounded-2xl p-6 shadow-lg">
+                    <div class="flex flex-col gap-3 mb-4">
+                        <div
+                            class="bg-gradient-to-r from-pink-500 to-purple-500 w-12 h-12 rounded-xl flex items-center justify-center">
+                            <i class="fa-solid fa-mobile-screen text-white"></i>
+                        </div>
+                        <h3 class="text-white font-semibold text-lg">Mobile Friendly</h3>
+                    </div>
+                    <p class="text-white/70 text-sm">
+                        Listen on the go with seamless mobile experience and offline downloads.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-span-2 bg-[#1a1233] rounded-2xl p-6 shadow-lg">
+                    <div class="flex flex-col gap-3 mb-4">
+                        <div
+                            class="bg-gradient-to-r from-pink-500 to-purple-500 w-12 h-12 rounded-xl flex items-center justify-center">
+                            <i class="fa-solid fa-globe text-white"></i>
+                        </div>
+                        <h3 class="text-white font-semibold text-lg">Global Community</h3>
+                    </div>
+                    <p class="text-white/70 text-sm">
+                        Connect with tech enthusiasts from over 120 countries worldwide.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-span-2 bg-[#1a1233] rounded-2xl p-6 shadow-lg">
+                    <div class="flex flex-col gap-3 mb-4">
+                        <div
+                            class="bg-gradient-to-r from-pink-500 to-purple-500 w-12 h-12 rounded-xl flex items-center justify-center">
+                            <i class="fa-solid fa-microphone-lines text-white"></i>
+                        </div>
+                        <h3 class="text-white font-semibold text-lg">Exclusive Interviews</h3>
+                    </div>
+                    <p class="text-white/70 text-sm">
+                        Get exclusive access to industry titans, startup founders, and tech visionaries.
+                    </p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-[#1a1233] rounded-2xl p-6 shadow-lg">
+                    <div class="flex flex-col gap-3 mb-4">
+                        <div
+                            class="bg-gradient-to-r from-pink-500 to-purple-500 w-12 h-12 rounded-xl flex items-center justify-center">
+                            <i class="fa-solid fa-book-open text-white"></i>
+                        </div>
+                        <h3 class="text-white font-semibold text-lg">Rich Resources</h3>
+                    </div>
+                    <p class="text-white/70 text-sm">
+                        Access show notes, transcripts, and learning materials for every episode.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- ================= EPISODES ================= -->
+    <section class="bg-[#0e0b1a] py-16">
+        <div class="max-w-6xl mx-auto px-4">
+
+            <h2 class="text-3xl lg:text-4xl font-bold text-white text-center mb-12">
+                Featured Episodes
+            </h2>
+
+            <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+                <!-- Card 1 -->
+                <div class="bg-[#1a1233] rounded-2xl shadow-lg overflow-hidden">
+                    <iframe class="w-full aspect-video" src="https://www.youtube.com/embed/eIrMbAQSU34"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen></iframe>
+
+                    <div class="p-6">
+                        <h3 class="text-white font-semibold text-lg mb-2">Motivation for Java Beginner Programmers</h3>
+                        <p class="text-white text-sm mb-4">
+                            Powerful motivation that helps programmers stay focused, disciplined, consistent,
+                            productive, and committed.
+                        </p>
+                        <div class="flex items-center gap-2 text-green-400 text-sm">
+                            <i class="fa-regular fa-clock"></i><span>18 min</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <!-- Card 2 -->
+                <div class="bg-[#1a1233] rounded-2xl shadow-lg overflow-hidden">
+                    <iframe class="w-full aspect-video" src="https://www.youtube.com/embed/MPXXmeW7dHI"
+                        title="Programmer Motivation"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+
+                    <div class="p-6">
+                        <h3 class="text-white font-semibold text-lg mb-2">
+                            Programmer Motivation – Stay Focused
+                        </h3>
+
+                        <p class="text-white/70 text-sm mb-4">
+                            A powerful motivational video to help programmers stay disciplined, focused, and consistent
+                            in coding.
+                        </p>
+
+                        <div class="flex items-center gap-2 text-green-400 text-sm">
+                            <i class="fa-regular fa-clock"></i>
+                            <span>10 min</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Card 3 -->
+                <!-- Card 3 -->
+                <div class="bg-[#1a1233] rounded-2xl shadow-lg overflow-hidden">
+                    <iframe class="w-full aspect-video" src="https://www.youtube.com/embed/b5695xMBbHw"
+                        title="Coding Motivation"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+
+                    <div class="p-6">
+                        <h3 class="text-white font-semibold text-lg mb-2">
+                            Coding Motivation – Never Give Up
+                        </h3>
+
+                        <p class="text-white/70 text-sm mb-4">
+                            A strong motivational video for programmers to stay consistent, overcome frustration, and
+                            keep coding.
+                        </p>
+
+                        <div class="flex items-center gap-2 text-green-400 text-sm">
+                            <i class="fa-regular fa-clock"></i>
+                            <span>14 min</span>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= HOST ================= -->
+    <section id="host" class="bg-[#12071f] py-10">
+        <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-10 px-6">
+
+            <img src="images/host.png" class="w-72 rounded-xl" alt="Host">
+
+            <div>
+                <h3 class="text-3xl font-bold mb-4">Alex Carter</h3>
+                <p class="text-white/70 mb-4">
+                    Tech entrepreneur & productivity expert, and lifelong learner. Alex has been in the tech.Tech
+                    entrepreneur & productivity expert, and lifelong learner. Alex has been in the tech.
+                </p>
+                <div class="flex gap-5 text-xl">
+
+                    <i class="fa-brands fa-linkedin 
+     bg-gradient-to-r from-pink-500 to-purple-500 
+     bg-clip-text text-transparent"></i>
+
+                    <i class="fa-brands fa-x-twitter 
+     bg-gradient-to-r from-blue-400 to-cyan-400 
+     bg-clip-text text-transparent"></i>
+
+                    <i class="fa-brands fa-instagram 
+     bg-gradient-to-r from-yellow-400 via-pink-500 to-purple-500 
+     bg-clip-text text-transparent"></i>
+
+                    <i class="fa-brands fa-youtube 
+     bg-gradient-to-r from-red-500 to-pink-600 
+     bg-clip-text text-transparent"></i>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-[#0e0b1a] py-12 text-center">
+
+        <!-- Logo -->
+        <img src="images/TechWave.png" class="mx-auto w-32 mb-6" alt="TechWave Logo">
+
+        <!-- Platforms with Icons -->
+        <div class="flex justify-center gap-8 text-white/70 mb-6">
+
+            <div class="flex items-center gap-2">
+                <i class="fa-brands fa-spotify text-green-500 text-xl"></i>
+                <span class="text-sm">Spotify</span>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <i class="fa-brands fa-apple text-white text-xl"></i>
+                <span class="text-sm">Apple Podcasts</span>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <i class="fa-brands fa-youtube text-red-500 text-xl"></i>
+                <span class="text-sm">YouTube</span>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <i class="fa-brands fa-x-twitter text-white text-xl"></i>
+                <span class="text-sm">Twitter</span>
+            </div>
+        </div>
+
+        <!-- Divider -->
+
+
+
+        <!-- Copyright -->
+        <p class="text-white/50 text-sm">
+            © 2026 TechWave Podcast. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
